@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hkt03\\Desktop\\\uC778\uACF5\uC9C0\uB2A5 \uACF5\uBD80\\A\uC54C\uACE0\uB9AC\uC998\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D371979-7FB0-494D-A1AD-94E713B6185E}|A\uC54C\uACE0\uB9AC\uC998.vcxproj|C:\\Users\\hkt03\\Desktop\\\uC778\uACF5\uC9C0\uB2A5 \uACF5\uBD80\\A\uC54C\uACE0\uB9AC\uC998\\A\uC54C\uACE0\uB9AC\uC998.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1D371979-7FB0-494D-A1AD-94E713B6185E}|A\uC54C\uACE0\uB9AC\uC998.vcxproj|solutionrelative:A\uC54C\uACE0\uB9AC\uC998.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "A\uC54C\uACE0\uB9AC\uC998.c",
+              "DocumentMoniker": "C:\\Users\\hkt03\\Desktop\\\uC778\uACF5\uC9C0\uB2A5 \uACF5\uBD80\\A\uC54C\uACE0\uB9AC\uC998\\A\uC54C\uACE0\uB9AC\uC998.c",
+              "RelativeDocumentMoniker": "A\uC54C\uACE0\uB9AC\uC998.c",
+              "ToolTip": "C:\\Users\\hkt03\\Desktop\\\uC778\uACF5\uC9C0\uB2A5 \uACF5\uBD80\\A\uC54C\uACE0\uB9AC\uC998\\A\uC54C\uACE0\uB9AC\uC998.c*",
+              "RelativeToolTip": "A\uC54C\uACE0\uB9AC\uC998.c*",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAAAGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-12-16T10:15:06.52Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
